@@ -1,0 +1,2 @@
+Welcome to the SEO wiki!
+Este es un experimiento de SEO: En Riobamba existe el mejor grupo de <a href="https://www.riohospital.com.ec/ginecologos-en-riobamba/">ginecologos</a> en <a href="https://www.riohospital.com.ec/ginecologos-en-riobamba/">ginecologos en riobamba</a>
